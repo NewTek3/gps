@@ -50,10 +50,10 @@ footer{text-align:center;color:var(--muted);padding:50px 20px 34px;border-top:1p
 <header class="topbar"><div class="brand"><span class="globe">🌐</span> Info24News GPS</div>
 <nav class="lang"><button id="btn-ro" class="active" onclick="setLang('ro')">🇷🇴 RO</button><button id="btn-en" onclick="setLang('en')">🇬🇧 EN</button></nav></header>
 <div class="wrap">
-<div class="hero"><span class="badge" data-i18n="badge">🏠 Gratuit pe telefon • Hartă 3D • v16</span>
+<div class="hero"><span class="badge" data-i18n="badge">🏠 Gratuit pe telefon • Hartă 3D • v17</span>
 <h1>Info24News <span class="grad">GPS</span></h1>
 <p class="sub" data-i18n="sub">Vezi unde ești, pe unde ai trecut și cum ajungi unde ai treabă — hartă 3D, trasee și istoric cu dată și oră, totul în aplicație, fără să te trimită în altă parte.</p>
-<div class="cta"><a class="btn btn-dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/Info24News-GPS-v16.apk">⬇️ <span data-i18n="dl">Descarcă GPS v16 gratuit</span></a>
+<div class="cta"><a class="btn btn-dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/Info24News-GPS-v17.apk">⬇️ <span data-i18n="dl">Descarcă GPS v17 gratuit</span></a>
 <a class="btn btn-ghost" href="#functii">✨ <span data-i18n="see">Vezi ce știe</span></a></div>
 <div class="phone"><div class="screen">
 <div class="where" data-i18n="where">🏠 Ești în: localitatea ta, comuna ta, județul tău</div>
@@ -81,7 +81,7 @@ footer{text-align:center;color:var(--muted);padding:50px 20px 34px;border-top:1p
 
 <section><div class="card reveal" style="text-align:center;padding:42px 30px"><h2 data-i18n="endT">Ia-l cu tine la drum</h2>
 <p class="lead" data-i18n="endP">Gratuit pentru telefonul Android. Actualizarea se face din aplicație, cu Acceptă sau Refuză — niciodată obligatorie, istoricul tău rămâne.</p>
-<a class="btn btn-dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/Info24News-GPS-v16.apk">⬇️ <span data-i18n="dl2">Descarcă Info24News GPS v16</span></a></div></section>
+<a class="btn btn-dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/Info24News-GPS-v17.apk">⬇️ <span data-i18n="dl2">Descarcă Info24News GPS v17</span></a></div></section>
 </div>
 <!-- INFO24-STATS-START -->
 <section id="info24-stats" aria-label="Statistici" style="max-width:980px;margin:34px auto 10px;padding:22px 16px;text-align:center;font-family:inherit">
@@ -144,7 +144,7 @@ window.addEventListener("popstate",nav);["pushState","replaceState"].forEach(fun
 <!-- /InfoStat -->
 </footer>
 <script>
-const T={en:{badge:"🏠 Free on phone • 3D map • v16",sub:"See where you are, where you have been and how to get where you need — 3D map, routes and history with date and time, all inside the app, without sending you elsewhere.",dl:"Download GPS v16 free",see:"See what it does",
+const T={en:{badge:"🏠 Free on phone • 3D map • v17",sub:"See where you are, where you have been and how to get where you need — 3D map, routes and history with date and time, all inside the app, without sending you elsewhere.",dl:"Download GPS v17 free",see:"See what it does",
 where:"🏠 You are in: your village, your commune, your county",histT:"Your history",hist1:"Today, morning — leaving home",hist2:"On the road — the route draws itself",hist3:"Evening — see where you went, with the times",
 fT:"Made for your journeys",fP:"Leave for work in the morning, see the whole route in the evening. Search a village, get directions on the app's map.",
 f1T:"3D map inside the app",f1:"Up-to-date 3D map you can enlarge. Directions are drawn on our map; we don't send you to another app.",
@@ -154,7 +154,7 @@ f4T:"Search villages and cities",f4:"Search any village or city on the map and g
 f5T:"All-day recording",f5:"Start it when you leave and it does not stop by itself. In the evening, at home, calmly see where you went.",
 f6T:"News, one button away",f6:"Direct button to Info24News.org: “News • Daily Bulletins Teleorman, Olt & Giurgiu”, plus location-permission help for your phone brand.",
 sT:"How you use it",sP:"Simple, like a walk.",s1T:"Open and start",s1:"Tap start recording when you leave home.",s2T:"The route draws itself",s2:"See on the map where you are and which places you pass.",s3T:"Evening: the history",s3:"Come back to the app and see the whole journey, with the times.",
-endT:"Take it on the road",endP:"Free for your Android phone. Updates happen inside the app, with Accept or Refuse — never forced, your history stays.",dl2:"Download Info24News GPS v16",
+endT:"Take it on the road",endP:"Free for your Android phone. Updates happen inside the app, with Accept or Refuse — never forced, your history stays.",dl2:"Download Info24News GPS v17",
 foot:"News • Daily bulletins Teleorman, Olt & Giurgiu — and free apps for phone and TV.",partners:"Partners"}};
 const original={};document.querySelectorAll('[data-i18n]').forEach(el=>original[el.dataset.i18n]=el.innerHTML);
 function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;el.innerHTML=(l==='en'&&T.en[k])?T.en[k]:original[k]});
